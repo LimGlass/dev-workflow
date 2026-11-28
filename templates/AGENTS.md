@@ -11,7 +11,7 @@ Shared rules for every coding agent (Claude Code, Codex) working in this reposit
 - Test: `{{TEST_COMMAND}}`
 - Lint / format: `{{LINT_COMMAND}}`
 
-Run the test command before asking for review. If a command cannot run on this machine, say so in the task file instead of skipping silently.
+Run every new test against the unfixed code first and record the result. Run the test command before asking for review. If a command cannot run on this machine, say so in the task file instead of skipping silently.
 
 ## Hard rules
 
